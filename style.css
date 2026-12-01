@@ -6,9 +6,11 @@
     --border:rgba(118, 117, 117, 0.364);
     --text:linear-gradient(90deg, #7c8cff 0%,#8c7bff 55%, #b366e8 100%);
     --btn:  linear-gradient(90deg, #7c8cff 0%, #bd7ce0 54%, #f553a5 100%);
+    --feature: linear-gradient(90deg, #d946ef 0%, #a855f7 55%, #6366f1 100%)
 }
 body{
     background-color: rgba(0, 0, 0, 0.888);
+   
 }
 .center ul{
 list-style-type: none;
@@ -21,11 +23,13 @@ list-style-type: none;
     position: fixed;
     top: 0px;
     left: 12%;
+   cursor: pointer;
   
 }
-.hero{
+.hero, .feature-main{
 margin-top: 13%;
 }
+
 .btn-1{
       background: var(--btn);
       box-shadow: 1px 1px 2px 2px  #ffeaea2e;
@@ -74,4 +78,67 @@ margin-top: 13%;
      -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     font-family: heading;
+}
+.navbar{
+     border: 1px solid var(--border);
+    border-top: 3px solid rgb(83, 0, 128);
+    width: 90%;
+    position: fixed;
+    top: 20px;
+    left: 5%;
+    cursor: pointer;
+}
+
+.btn-w{
+width:18rem;
+}
+.bg-color{
+    background-color: rgba(102, 51, 153, 0.371) ;
+    width: 120%;
+    border-left: 6px solid rgb(89, 19, 158);
+}
+ul a{
+    color: rgb(169, 169, 169);
+    text-decoration: none;
+    
+}
+ul a:hover{
+    color: white;
+    
+}
+.feature-main h2{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.btn-3{
+background: var(--feature);
+/* box-shadow: 0 0 20px rgb(217, 70, 239, 0.5);purple*/
+box-shadow: 0 0 10px rgb(217, 70, 239, 0.75);
+filter: brightness(1.08);
+}
+.text-3{
+    background: var(--feature);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.bord{
+    border: 1px solid var(--border);
+}
+.bord:hover{
+    border: 1px solid rgba(93, 12, 173, 0.644);
+}
+
+.icon-5 i{
+    background: linear-gradient(130deg, #7c8cff 0%, #bd7ce0 54%, #f553a5 100%);;
+}
+.sec-3, .sec-2{
+    margin-top: 14%;
+    margin-bottom: 5%;
+}
+.icon-4{
+    background-color: rgba(170, 10, 218, 0.447);
+    color: rgb(170, 10, 218);
+}
+.chip-2{
+    background-color: rgba(79, 7, 173, 0.419);
+    color:rgb(79, 7, 173,)
 }
