@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8 start-50">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+  <title>HOME</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
     integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
@@ -15,9 +15,11 @@
 
 <body>
   <div>
-    <nav class="nav-1 ">
+    <!-- _______________________________________________________________NAVBAR CREATED -->
+    <nav class="nav-1 lg:d-block md: d-none ">
       <div
         class="container d-flex justify-content-between align-items-center w-100 mt-10 nav-main rounded-pill pe-10 ps-10 pt-3 pb-3 bg-1">
+    <!-- ____________________________________________________NAVBAR IMG -->
         <div class="left">
           <div class=" w-12"><img src="https://aiqvar.mantrakshdevs.com/assets/logo-light-Ctky6Ou6.png" alt="logo"
               class="img-fluid"></div>
@@ -26,7 +28,7 @@
           <div>
             <ul class="d-flex align-items-center mt-5 fs-md">
               <li class="ms-10 text-1 pb-2 pt-2">Home</li>
-              <li class="ms-10">Feature</li>
+              <li class="ms-10"><a href="features.html" c>Feature</a></li>
               <li class="ms-10">Pricing</li>
               <li class="ms-10">Service</li>
               <li class="ms-10">Blog</li>
@@ -47,28 +49,86 @@
         </div>
       </div>
     </nav>
+  <!-- ____________________________________________________NAV ENDED HERE -->
+   <!-- ____________________________________________________mob-nav -->
+    <mobnav>
+  <nav class="navbar lg:d-none md:d-block rounded-pill ps-10 pe-10 bg-2">
+  <div class="container-fluid md:">
+   <div class="md: w-3"><img src="https://aiqvar.mantrakshdevs.com/assets/logo-sm-C4dLngWm.png" alt="logo" class="img-fluid"></div>
+    
+    <button class="btn-icon navbar-toggler bg-3 rounded-5" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer" aria-controls="navbarDrawer" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon" aria-hidden="true"></span>
+    </button>
+    
+    <dialog class="drawer drawer-end" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+      <div class="drawer-header">
+        <div class="drawer-title md: w-12" id="navbarDrawerLabel"> <img src="https://aiqvar.mantrakshdevs.com/assets/logo-light-Ctky6Ou6.png" alt="logo" class="img-fluid"></div>
+        <button type="button" class="btn-close w-6" data-bs-dismiss="drawer" aria-label="Close"></button>
+      </div>
+      <hr>
+      <div class="drawer-body mb-2 md:mb-0">
+        <ul class="nav navbar-nav me-auto">
+          <li class="nav-item bg-color rounded-9 px-2 py-3  md:fs-lg">
+            <a class="nav-link active " aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item  md:fs-lg mt-5">
+            <a class="nav-link " href="features.html">Feature</a>
+          </li>
+            <li class="nav-item  md:fs-lg mt-5">
+            <a class="nav-link " href="#">Pricing</a>
+          </li>
+            <li class="nav-item  md:fs-lg mt-5">
+            <a class="nav-link " href="#">Service</a>
+          </li>
+            <li class="nav-item  md:fs-lg mt-5">
+            <a class="nav-link " href="#">Blog</a>
+          </li>
+           <div>
+<div class="d-grid  w-100 mx-auto md:d-block ">
+  <div >
+  <button class=" rounded-pill btn-1 btn-w mx-auto mt-5 px-4 py-2 sm:px-0 py-0 mx-auto" type="button">Get Started</button></div>
+  <div>
+  <button class=" btn-2 rounded-pill mt-5 btn-w mx-auto px-4 py-2 bg-2" type="button">Sign In</button></div>
+</div>
+
+            <div class="menu">
+              <a class="menu-item" href="#">Action</a>
+              <a class="menu-item" href="#">Another action</a>
+              <hr class="menu-divider">
+              <a class="menu-item" href="#">Something else here</a>
+            </div>
+          </li>
+      </div>
+    </dialog>
   </div>
+</nav></div>
+    </mobnav>
+    <!-- _______________________________________________________________mob-nav end here -->
+   <!--_________________________________________________________HERO SECTION STARTED -->
   <div class="hero  ">
   
-    <div class="container row justify-content-center align-items-center mt-10">
-      <div class="col-6 image hero-right">
-        <div> <span class="chip icon-3 theme-inverse w-9 chip-1 fs-md">Permium AI Sasa </span></div>
-        <h1 class="fs-6xl me-4 mt-5">Own Your Piece
+    <div class="container  row justify-content-center align-items-center mt-10 md: w-100">
+      <!-- __________________________________________________________________TEXT OF HERO SECTION -->
+      <div class="col-6  md: col-12 hero-right ">
+        <div class=" md: w-12 mx-auto"> <span class="chip icon-3 theme-inverse w-9 chip-1 fs-md md: w-12">Permium AI SaaS Main  </span></div>
+        <h1 class=" fs-5xl me-6 mt-5  md: fs-lg w-75 mx-auto me-0 ">Own Your Piece
           of the AI SaaS
          <span class="text-2">Universe.</span> </h1>
-        <p class="fs-lg fg-secondary">Welcome to <span class="fg-emphasis-inverse">AiQvar</span>. We provide advanced, intelligent AI tools and machine learning
+        <p class="fs-lg fg-secondary md: fs-md w-75 mx-auto mt-5">Welcome to <span class="fg-emphasis-inverse">AiQvar</span>. We provide advanced, intelligent AI tools and machine learning
           UI solutions to build the future of SaaS.</p>
+          <div class="md: w-75 mx-auto">
         <button type="button"
-          class=" btn-1 fs-md pt-5 pb-5 ps-10 pe-10  btn-solid btn-styled btn-lg rounded-pill ms-5 mt-5">Get Started
+          class=" btn-1 fs-md pt-5 pb-5 ps-10 pe-10  btn-solid btn-styled btn-lg rounded-pill ms-5 mt-5 md: me-5 ps-0 pe-0 mt-0 mb-0">Get Started
           <i class="fa-solid fa-arrow-right-long" width="16" height="16" aria-hidden="true">
           </i>
         </button>
         <button type="button" class="fg-emphasis-inverse fs-md pt-5 pb-5 ps-8 pe-8 theme-secondary btn-outline btn-lg rounded-pill btn-2 mt-5">
          <i class="fa-solid fa-play"></i> Explore More
         </button>
+        </div>
         <div>
           <div>
-            <div class="avatar-stack mt-8">
+            <div class="avatar-stack mt-8 md: w-75 mx-auto" >
                <span class="ms-8 mt-3 fg-secondary">Trusted by <span class="fg-emphasis-inverse">5,000+</span> teams worldwide</span>
   <span class="avatar">
     
@@ -87,17 +147,18 @@
           </div>
         </div>
       </div>
-      <div class="col-6  hero-left ms-8 rounded-9">
-        <div id="carouselExample" class="carousel carousel-overlay slide">
+      <!-- ____________________________________________________________________HERO CAROUSAL HERE -->
+      <div class="col-6 hero-left ms-8 rounded-9 md: col-12 ms-0 ">
+        <div id="carouselExample" class="carousel carousel-overlay slide  ">
           <div class="carousel-inner rounded-5">
-            <div class="carousel-item active">
-              <img src="https://aiqvar.mantrakshdevs.com/assets/1-2dBmK6nO.png" class="d-block w-100" alt="robot-hero">
+            <div class="carousel-item active ">
+              <img src="https://aiqvar.mantrakshdevs.com/assets/1-2dBmK6nO.png" class="d-block w-100 md: img-fluid " alt="robot-hero">
             </div>
             <div class="carousel-item">
-              <img src="https://aiqvar.mantrakshdevs.com/assets/2-DralmXIC.png" class="d-block w-100" alt="robot-hero">
+              <img src="https://aiqvar.mantrakshdevs.com/assets/2-DralmXIC.png" class="d-block w-100 md: img-fluid" alt="robot-hero">
             </div>
             <div class="carousel-item">
-              <img src="https://aiqvar.mantrakshdevs.com/assets/3-qxX-2g2f.png" class="d-block w-100" alt="robot-hero">
+              <img src="https://aiqvar.mantrakshdevs.com/assets/3-qxX-2g2f.png" class="d-block w-100 md: img-fluid" alt="robot-hero">
             </div>
           </div>
           <div class="carousel-overlay-controls">
@@ -124,7 +185,8 @@
           </div>
         </div>
       </div>
-      
+      </div>
+      <!-- __________________________________________________________________HERO END HERE -->
     </div>
 
 
