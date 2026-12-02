@@ -142,3 +142,18 @@ filter: brightness(1.08);
     background-color: rgba(79, 7, 173, 0.419);
     color:rgb(79, 7, 173,)
 }
+.text-5{
+    background: var(--btn);
+        -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+}
+.btn-5{
+    background: var(--btn);
+}
+.card-1{
+    border: 3px solid rgb(111, 31, 192);
+}
+.box{
+    margin-top: 10%;
+}
