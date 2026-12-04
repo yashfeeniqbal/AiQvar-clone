@@ -1,0 +1,91 @@
+/* --------------login-content----------- */
+.login-content{
+    /* background-color: palevioletred; */
+    border: 3px solid rgb(108, 90, 108) ;
+    display: flex;
+    /* width: 85%; */
+    margin-left: 50px;
+    margin-right: 0px;
+    padding-right: 0px;
+    padding-left: 0px;
+    margin-top: 20px;
+    border-radius: 30px;
+}
+
+.image{
+    background: #260b4d;
+background: linear-gradient(90deg, rgb(90, 31, 105) 49%, rgba(191, 76, 199, 1) 60%, rgba(74, 13, 105, 1) 74%);
+    /* border: 1px solid orange; */
+    width: 50%;
+    padding-right: 20px;
+    border-radius: 30px;
+
+}
+h4{
+    text-align: center;
+}
+
+.login-content p{
+    text-align: center;
+}
+/* ------------form-------------- */
+.form{
+    background: #02000a;
+background: linear-gradient(90deg, rgba(2, 0, 10, 1) 9%, rgba(76, 39, 84, 1) 54%, rgba(57, 1, 74, 1) 100%);
+    /* border: 2px solid red; */
+    /* width: 90%; */
+    margin-left: 0px;
+    margin-right: 10px;
+    border-radius: 30px;
+}
+
+.Acc{
+    text-align: center;
+    padding: 10px 10px 10px 10px;
+}
+
+.form-box{
+    /* width: 600px; */
+    margin: 50px auto;
+    text-align: center;
+    padding-left: 30px;
+}
+
+.form-box label{
+    display: block;
+    text-align: left;
+}
+.form-box input{
+    /* width: 80%; */
+    display: block;
+    
+}
+
+.form-box input[type="checkbox"]{
+    /* width: 16px; */
+    height: 16px;
+}
+.check{
+    text-align: center;
+}
+/* ---------------buttom------------ */
+
+.btn-solid theme-primary{
+    /* margin: 10px 30px 30px 10px; */
+    padding: 10px 10px 50px 30px;
+
+}
+
+.btn-solid {
+    /* margin-bottom: 20px; */
+    padding-left: 100px;
+    padding-right: 100px;
+    border-radius: 20px;
+    background: #0800f0;
+background: linear-gradient(90deg, rgba(8, 0, 240, 1) 0%, rgba(117, 9, 121, 1) 35%, rgba(255, 0, 132, 1) 100%);
+border: none;
+}
+
+.sign{
+    margin-top: 10px;
+}
