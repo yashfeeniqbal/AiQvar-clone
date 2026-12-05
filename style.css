@@ -9,7 +9,7 @@
     --feature: linear-gradient(90deg, #d946ef 0%, #a855f7 55%, #6366f1 100%)
 }
 body{
-    background-color: rgba(0, 0, 0, 0.888);
+    /* background-color: rgba(0, 0, 0, 0.888); */
    
 }
 .center ul{
@@ -27,7 +27,7 @@ list-style-type: none;
   
 }
 .hero, .feature-main{
-margin-top: 13%;
+margin-top: 15%;
 }
 
 .btn-1{

@@ -283,6 +283,9 @@ background: linear-gradient(90deg, rgba(17, 17, 153, 1) 9%, rgba(143, 43, 194, 1
 
 }
 
+section{
+margin-top: 30%;
+}
 
 /* ------------ TABLET RESPONSIVE ------------ */
 
